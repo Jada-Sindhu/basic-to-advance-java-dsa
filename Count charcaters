@@ -1,0 +1,27 @@
+
+import java.util.Scanner;
+public class Main {
+
+    static void characters(String name) {
+
+        int count = 0;
+
+        for(int i = 0; i < name.length(); i++) {
+            count = count + 1;
+        }
+
+        System.out.println("Total characters: " + count);
+    }
+
+    public static void main(String[] args) {
+
+        Scanner s = new Scanner(System.in);
+
+        System.out.println("Enter a name:");
+        String name = s.next();
+
+        characters(name);
+
+        s.close();
+    }
+}
